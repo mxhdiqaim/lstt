@@ -1,1 +1,1 @@
-# Local Speech to Text
+# Local Speech to Text app
